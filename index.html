@@ -76,7 +76,6 @@
       padding: 15px 14px 44px 14px;
     }
 
-    /* টপ ট্রাস্ট বার */
     .top-trust-bar {
       display: flex;
       align-items: center;
@@ -121,7 +120,6 @@
       50% { transform: scale(1.3); opacity: 0.65; }
     }
 
-    /* ব্যানার স্লাইডার */
     .banner-slider-box {
       position: relative;
       border-radius: 24px;
@@ -273,7 +271,6 @@
       transition: width 0.1s linear;
     }
 
-    /* ডাইনামিক রেফার কোড কার্ড */
     .ref-banner {
       background: linear-gradient(135deg, rgba(255, 209, 59, 0.13), rgba(24, 230, 255, 0.09));
       border: 1px dashed rgba(255, 209, 59, 0.55);
@@ -325,7 +322,6 @@
       transform: scale(0.96);
     }
 
-    /* হিরো কার্ড */
     .hero-card {
       position: relative;
       background: linear-gradient(155deg, rgba(22, 36, 80, 0.9), rgba(8, 15, 30, 0.97));
@@ -497,7 +493,6 @@
       font-weight: 600;
     }
 
-    /* উন্নত ডাউনলোড বাটন ও অপশন বক্স */
     .dl-btn {
       position: relative;
       display: flex;
@@ -641,7 +636,6 @@
       gap: 4px;
     }
 
-    /* সেকশন কার্ড */
     .section-card {
       margin-top: 14px;
       background: var(--glass);
@@ -760,7 +754,6 @@
       line-height: 1.42;
     }
 
-    /* মার্ক করা ভিজ্যুয়াল ইনস্টল গাইড ও সমস্যা সমাধান */
     .visual-guide-box {
       background: rgba(5, 11, 24, 0.78);
       border: 1px solid rgba(24, 230, 255, 0.22);
@@ -883,7 +876,6 @@
       color: #ffffff;
     }
 
-    /* FAQ সেকশন */
     .faq-list {
       display: flex;
       flex-direction: column;
@@ -951,13 +943,11 @@
 </head>
 <body>
   <div class="page-wrap">
-    <!-- টপ ট্রাস্ট বার -->
     <div class="top-trust-bar">
       <span class="verified-pill"><i class="fas fa-shield-check"></i> অফিসিয়াল ভেরিফায়েড APK</span>
       <span class="live-pill"><span class="live-dot"></span> সার্ভার সক্রিয়</span>
     </div>
 
-    <!-- প্রিমিয়াম ব্যানার স্লাইডার -->
     <div class="banner-slider-box" id="bannerSliderBox">
       <div class="banner-track" id="bannerTrack"></div>
       <button type="button" class="slider-nav-btn slider-prev" aria-label="পূর্ববর্তী স্লাইড" onclick="manualSlide(-1)">
@@ -972,7 +962,6 @@
       </div>
     </div>
 
-    <!-- ডাইনামিক ইউজার রেফার কোড বক্স -->
     <div class="ref-banner" id="refBannerBox">
       <div>
         <span class="ref-info-label" id="refBannerLabel"><i class="fas fa-ticket-alt" style="color:var(--gold);"></i> রেফারেল ইনভাইট কোড (রেজিস্ট্রেশনে ব্যবহার করুন)</span>
@@ -983,7 +972,6 @@
       </button>
     </div>
 
-    <!-- মূল হিরো কার্ড -->
     <div class="hero-card">
       <div class="app-icon-orbit">
         <div class="orbit-ring"></div>
@@ -1020,8 +1008,7 @@
         </div>
       </div>
 
-      <!-- গিটহাবে থাকা MyWebApp.apk ফাইলের সাথে লিংক মিলানো আছে -->
-      <a href="MyWebApp.apk" download="MyWebApp.apk" rel="noopener noreferrer" class="dl-btn" id="mainDownloadBtn" onclick="handleDownloadClick()">
+      <a href="মাই%20প্রফিট.apk" download="মাই প্রফিট.apk" rel="noopener noreferrer" class="dl-btn" id="mainDownloadBtn" onclick="handleDownloadClick()">
         <i class="fas fa-download"></i>
         <span>এখনই APK ডাউনলোড করুন</span>
       </a>
@@ -1046,7 +1033,7 @@
       </div>
 
       <div class="dl-feedback" id="dlFeedbackBox">
-        <i class="fas fa-check-circle"></i> আপনার ডাউনলোড শুরু হয়েছে! ডাউনলোড সম্পন্ন হলে ফাইল ম্যানেজার বা নোটিফিকেশন বার থেকে <b id="feedbackFileName">MyWebApp.apk</b> ট্যাপ করে ইনস্টল করুন।
+        <i class="fas fa-check-circle"></i> আপনার ডাউনলোড শুরু হয়েছে! ডাউনলোড সম্পন্ন হলে ফাইল ম্যানেজার বা নোটিফিকেশন বার থেকে <b id="feedbackFileName">মাই প্রফিট.apk</b> ট্যাপ করে ইনস্টল করুন।
       </div>
 
       <div class="meta-line">
@@ -1058,7 +1045,6 @@
       </div>
     </div>
 
-    <!-- প্ল্যাটফর্ম গল্প ও ব্যবহার অভিজ্ঞতা -->
     <div class="section-card">
       <h2 class="section-heading"><i class="fas fa-book-open"></i> কীভাবে কাজ করে মাই প্রফিট?</h2>
       <div class="story-box">
@@ -1086,7 +1072,6 @@
       </div>
     </div>
 
-    <!-- ফিচার সেকশন -->
     <div class="section-card">
       <h2 class="section-heading"><i class="fas fa-sparkles"></i> কেন মাই প্রফিট আলাদা?</h2>
       <div class="feature-grid">
@@ -1113,7 +1098,6 @@
       </div>
     </div>
 
-    <!-- ইনস্টল সমস্যা সমাধান ও মার্ক করা ভিজ্যুয়াল গাইড -->
     <div class="section-card" id="installGuideSection">
       <h2 class="section-heading"><i class="fas fa-shield-halved"></i> ইনস্টল সমস্যা সমাধান ও অনুমতি গাইড</h2>
 
@@ -1134,7 +1118,7 @@
         </div>
         <div class="step-row">
           <span class="step-badge">২</span>
-          <div class="step-text"><b>ডাউনলোড না দেখালে:</b> ব্রাউজারের উপরের ডানদিকের <b>⋮ (Three Dots) → Downloads</b> অথবা ফোনের <b>File Manager → Downloads</b> ফোল্ডারে গিয়ে <b class="js-apk-name">MyWebApp.apk</b> চাপুন।</div>
+          <div class="step-text"><b>ডাউনলোড না দেখালে:</b> ব্রাউজারের উপরের ডানদিকের <b>⋮ (Three Dots) → Downloads</b> অথবা ফোনের <b>File Manager → Downloads</b> ফোল্ডারে গিয়ে <b class="js-apk-name">মাই প্রফিট.apk</b> চাপুন।</div>
         </div>
         <div class="step-row">
           <span class="step-badge">৩</span>
@@ -1143,7 +1127,6 @@
       </div>
     </div>
 
-    <!-- FAQ সেকশন -->
     <div class="section-card" id="faqSection">
       <h2 class="section-heading"><i class="fas fa-circle-question"></i> সাধারণ জিজ্ঞাসা (FAQ)</h2>
       <div class="faq-list">
@@ -1162,7 +1145,7 @@
             <i class="fas fa-chevron-down"></i>
           </button>
           <div class="faq-a-box">
-            ইন্টারনেট সংযোগ ঠিক আছে কি না দেখুন এবং গিটহাবে <b>MyWebApp.apk</b> ফাইলটি সঠিকভাবে আপলোড ও কমিট করা আছে কি না যাচাই করুন। প্রয়োজনে ব্রাউজারের Downloads অপশন চেক করুন।
+            ইন্টারনেট সংযোগ ঠিক আছে কি না দেখুন এবং গিটহাবে <b>মাই প্রফিট.apk</b> ফাইলটি সঠিকভাবে আপলোড ও কমিট করা আছে কি না যাচাই করুন। প্রয়োজনে ব্রাউজারের Downloads অপশন চেক করুন।
           </div>
         </div>
         <div class="faq-item">
@@ -1194,7 +1177,6 @@
   <script>
     'use strict';
 
-    // সাধারণ কপি/ইনস্পেক্ট শর্টকাট প্রতিরোধ
     document.addEventListener('contextmenu', function (e) {
       e.preventDefault();
     });
@@ -1210,18 +1192,13 @@
       }
     });
 
-    // =========================================================================
-    // APK তথ্য ও অটো-বৃদ্ধির সেটিংস
-    // =========================================================================
     const PORTAL_CONFIG = {
-      apkHref: 'MyWebApp.apk',
-      apkDownloadName: 'MyWebApp.apk',
+      apkHref: 'মাই%20প্রফিট.apk',
+      apkDownloadName: 'মাই প্রফিট.apk',
       baseDownloadCount: 12480,
       defaultRefCode: 'MYPROFIT',
-
       launchDate: '2026-12-01',
       dailyIncreasePerDay: 85,
-
       intervalSeconds: 10,
       intervalIncrease: 1
     };
@@ -1240,9 +1217,6 @@
       });
     })();
 
-    // =========================================================================
-    // ব্যানার স্লাইডার
-    // =========================================================================
     (function buildBannerSlider() {
       const now = new Date();
       const daySeed = Math.floor(now.getTime() / 86400000);
@@ -1360,9 +1334,6 @@
       }
     })();
 
-    // =========================================================================
-    // মার্ক করা ভিজ্যুয়াল ইনস্টল গাইড ট্যাব
-    // =========================================================================
     const guideScreens = [
       '<div style="font-weight:700; color:#ffd13b; margin-bottom:5px;"><i class="fas fa-lock-open"></i> ব্রাউজার অনুমতি (Unknown Sources)</div>' +
       '<div style="color:#94a3b8; font-size:11.5px;">ফোনে প্রথমবার APK ওপেন করলে এই স্ক্রিন আসতে পারে:</div>' +
@@ -1422,7 +1393,6 @@
       }
     }
 
-    // URL থেকে ডাইনামিক ইউজার রেফারেল কোড পড়া
     (function initReferralCode() {
       const params = new URLSearchParams(window.location.search);
       const hashVal = (window.location.hash || '').replace(/^#/, '').trim();
@@ -1488,9 +1458,6 @@
       });
     }
 
-    // =========================================================================
-    // ডাউনলোড কাউন্টার
-    // =========================================================================
     const STORAGE_KEY = 'myProfitDlClickCount';
     let liveTickBonus = 0;
 
