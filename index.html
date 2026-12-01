@@ -883,6 +883,62 @@
       color: #ffffff;
     }
 
+    /* FAQ সেকশন */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .faq-item {
+      background: rgba(5, 11, 24, 0.68);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 15px;
+      overflow: hidden;
+    }
+
+    .faq-q-btn {
+      width: 100%;
+      background: transparent;
+      border: none;
+      color: #ffffff;
+      padding: 12px 13px;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      text-align: left;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      cursor: pointer;
+    }
+
+    .faq-q-btn i {
+      color: var(--gold);
+      font-size: 12px;
+      transition: transform 0.25s ease;
+      flex-shrink: 0;
+    }
+
+    .faq-item.open .faq-q-btn i {
+      transform: rotate(180deg);
+    }
+
+    .faq-a-box {
+      display: none;
+      padding: 0 13px 12px 13px;
+      font-size: 12px;
+      color: #cbd5e1;
+      line-height: 1.55;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      padding-top: 9px;
+    }
+
+    .faq-item.open .faq-a-box {
+      display: block;
+    }
+
     .footer-note {
       text-align: center;
       margin-top: 20px;
@@ -964,7 +1020,8 @@
         </div>
       </div>
 
-      <a href="MyWebApp.apk" download="MyProfit.apk" rel="noopener noreferrer" class="dl-btn" id="mainDownloadBtn" onclick="handleDownloadClick()">
+      <!-- গিটহাবে থাকা MyWebApp.apk ফাইলের সাথে লিংক মিলানো আছে -->
+      <a href="MyWebApp.apk" download="MyWebApp.apk" rel="noopener noreferrer" class="dl-btn" id="mainDownloadBtn" onclick="handleDownloadClick()">
         <i class="fas fa-download"></i>
         <span>এখনই APK ডাউনলোড করুন</span>
       </a>
@@ -989,7 +1046,7 @@
       </div>
 
       <div class="dl-feedback" id="dlFeedbackBox">
-        <i class="fas fa-check-circle"></i> আপনার ডাউনলোড শুরু হয়েছে! ডাউনলোড সম্পন্ন হলে ফাইল ম্যানেজার বা নোটিফিকেশন বার থেকে <b id="feedbackFileName">MyProfit.apk</b> ট্যাপ করে ইনস্টল করুন।
+        <i class="fas fa-check-circle"></i> আপনার ডাউনলোড শুরু হয়েছে! ডাউনলোড সম্পন্ন হলে ফাইল ম্যানেজার বা নোটিফিকেশন বার থেকে <b id="feedbackFileName">MyWebApp.apk</b> ট্যাপ করে ইনস্টল করুন।
       </div>
 
       <div class="meta-line">
@@ -1067,9 +1124,7 @@
           <button type="button" class="guide-tab-btn" onclick="switchGuideTab(2)">৩. ইনস্টল সম্পন্ন</button>
         </div>
 
-        <div class="mockup-screen" id="guideScreenBox">
-          <!-- JS দিয়ে মার্ক করা স্ক্রিন গাইড রেন্ডার হবে -->
-        </div>
+        <div class="mockup-screen" id="guideScreenBox"></div>
       </div>
 
       <div class="step-list">
@@ -1079,11 +1134,54 @@
         </div>
         <div class="step-row">
           <span class="step-badge">২</span>
-          <div class="step-text"><b>ডাউনলোড না দেখালে:</b> ব্রাউজারের উপরের ডানদিকের <b>⋮ (Three Dots) → Downloads</b> অথবা ফোনের <b>File Manager → Downloads</b> ফোল্ডারে গিয়ে <b class="js-apk-name">MyProfit.apk</b> চাপুন।</div>
+          <div class="step-text"><b>ডাউনলোড না দেখালে:</b> ব্রাউজারের উপরের ডানদিকের <b>⋮ (Three Dots) → Downloads</b> অথবা ফোনের <b>File Manager → Downloads</b> ফোল্ডারে গিয়ে <b class="js-apk-name">MyWebApp.apk</b> চাপুন।</div>
         </div>
         <div class="step-row">
           <span class="step-badge">৩</span>
           <div class="step-text"><b>অসম্পূর্ণ ফাইলের সমস্যা:</b> ইন্টারনেট সংযোগ বিচ্ছিন্ন হলে ফাইল অসম্পূর্ণ থাকতে পারে। তাই ডাউনলোড পুরো ১০০% শেষ হওয়ার পর <b>Install</b> বাটনে চাপ দিন।</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FAQ সেকশন -->
+    <div class="section-card" id="faqSection">
+      <h2 class="section-heading"><i class="fas fa-circle-question"></i> সাধারণ জিজ্ঞাসা (FAQ)</h2>
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button type="button" class="faq-q-btn" onclick="toggleFaq(this)">
+            <span>অ্যাপটি ডাউনলোড ও ইনস্টল করতে কি কোনো টাকা লাগে?</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-a-box">
+            না, মাই প্রফিট অ্যান্ড্রয়েড APK ফাইলটি সম্পূর্ণ বিনামূল্যে এখান থেকে সরাসরি ডাউনলোড ও ইনস্টল করা যায়।
+          </div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q-btn" onclick="toggleFaq(this)">
+            <span>ডাউনলোড বাটনে চাপ দিলে ফাইল কেন সেভ হচ্ছে না বা সমস্যা দেখাচ্ছে?</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-a-box">
+            ইন্টারনেট সংযোগ ঠিক আছে কি না দেখুন এবং গিটহাবে <b>MyWebApp.apk</b> ফাইলটি সঠিকভাবে আপলোড ও কমিট করা আছে কি না যাচাই করুন। প্রয়োজনে ব্রাউজারের Downloads অপশন চেক করুন।
+          </div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q-btn" onclick="toggleFaq(this)">
+            <span>রেফারেল কোড কোথায় এবং কীভাবে ব্যবহার করব?</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-a-box">
+            উপরের রেফারেল বক্স থেকে <b>“কপি কোড”</b> বাটনে চাপ দিয়ে কোডটি কপি করুন এবং অ্যাপে অ্যাকাউন্ট তৈরি বা রেজিস্ট্রেশনের সময় নির্ধারিত স্থানে পেস্ট করুন।
+          </div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q-btn" onclick="toggleFaq(this)">
+            <span>কোন কোন অ্যান্ড্রয়েড ফোনে অ্যাপটি চলবে?</span>
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-a-box">
+            Android 6.0 বা তার পরবর্তী প্রায় সব আধুনিক স্মার্টফোনে অ্যাপটি সহজেই কাজ করে।
+          </div>
         </div>
       </div>
     </div>
@@ -1113,21 +1211,19 @@
     });
 
     // =========================================================================
-    // প্রয়োজন অনুযায়ী নিচের APK তথ্য ও অটো-বৃদ্ধির সেটিংস বদলে নিতে পারেন
+    // APK তথ্য ও অটো-বৃদ্ধির সেটিংস
     // =========================================================================
     const PORTAL_CONFIG = {
       apkHref: 'MyWebApp.apk',
-      apkDownloadName: 'MyProfit.apk',
+      apkDownloadName: 'MyWebApp.apk',
       baseDownloadCount: 12480,
       defaultRefCode: 'MYPROFIT',
 
-      // দিন দিন স্বয়ংক্রিয়ভাবে বাড়ার সেটিংস:
-      launchDate: '2026-12-01', // শুরু তারিখ (YYYY-MM-DD)
-      dailyIncreasePerDay: 85, // প্রতি দিন কত করে বাড়বে
+      launchDate: '2026-12-01',
+      dailyIncreasePerDay: 85,
 
-      // পেজ খোলা থাকলে নির্দিষ্ট সময় পর পর বাড়ার সেটিংস:
-      intervalSeconds: 10,     // কত সেকেন্ড পর পর বাড়বে (যেমন 2, 5, 10 বা 600)
-      intervalIncrease: 1      // প্রতিবার কত করে বাড়বে
+      intervalSeconds: 10,
+      intervalIncrease: 1
     };
 
     (function applyPortalConfig() {
@@ -1145,7 +1241,7 @@
     })();
 
     // =========================================================================
-    // ব্যানার স্লাইডার ও রোটেটিং অফার/ফিচার কার্ড
+    // ব্যানার স্লাইডার
     // =========================================================================
     (function buildBannerSlider() {
       const now = new Date();
@@ -1319,7 +1415,14 @@
       }
     }
 
-    // URL থেকে ডাইনামিক ইউজার রেফারেল কোড পড়া (?ref=CODE বা ?code=CODE বা #CODE)
+    function toggleFaq(btn) {
+      const item = btn.closest('.faq-item');
+      if (item) {
+        item.classList.toggle('open');
+      }
+    }
+
+    // URL থেকে ডাইনামিক ইউজার রেফারেল কোড পড়া
     (function initReferralCode() {
       const params = new URLSearchParams(window.location.search);
       const hashVal = (window.location.hash || '').replace(/^#/, '').trim();
@@ -1386,7 +1489,7 @@
     }
 
     // =========================================================================
-    // দিন দিন + নির্ধারিত সময় পর পর + ক্লিক ভিত্তিক ডাউনলোড কাউন্টার
+    // ডাউনলোড কাউন্টার
     // =========================================================================
     const STORAGE_KEY = 'myProfitDlClickCount';
     let liveTickBonus = 0;
