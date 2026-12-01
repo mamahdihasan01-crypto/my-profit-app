@@ -1,75 +1,1479 @@
 <!DOCTYPE html>
 <html lang="bn">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>মাই প্রফিট - ডাউনলোড</title>
-    <style>
-        body {
-            font-family: 'Arial', sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            margin: 0;
-            color: white;
-            text-align: center;
-        }
-        .card {
-            background: rgba(255, 255, 255, 0.1);
-            padding: 40px;
-            border-radius: 20px;
-            backdrop-filter: blur(10px);
-            box-shadow: 0 8px 32px rgba(0,0,0,0.3);
-            border: 1px solid rgba(255,255,255,0.1);
-            max-width: 300px;
-            width: 90%;
-        }
-        .app-icon {
-            width: 80px;
-            height: 80px;
-            background: white;
-            border-radius: 15px;
-            margin: 0 auto 20px;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            font-size: 40px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
-        }
-        h2 { margin: 10px 0; font-size: 24px; }
-        p { font-size: 14px; opacity: 0.8; margin-bottom: 30px; }
-        .download-btn {
-            background: #00d2ff;
-            background: linear-gradient(to right, #3a7bd5, #00d2ff);
-            color: white;
-            text-decoration: none;
-            padding: 15px 30px;
-            border-radius: 50px;
-            font-weight: bold;
-            display: block;
-            transition: 0.3s;
-            box-shadow: 0 4px 15px rgba(0,210,255,0.4);
-        }
-        .download-btn:hover {
-            transform: scale(1.05);
-            box-shadow: 0 6px 20px rgba(0,210,255,0.6);
-        }
-        .version { font-size: 12px; margin-top: 15px; opacity: 0.5; }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>মাই প্রফিট (My Profit) — অফিসিয়াল অ্যাপ ডাউনলোড | Official Portal</title>
+  <meta name="description" content="মাই প্রফিট (My Profit) অফিসিয়াল অ্যান্ড্রয়েড অ্যাপ ডাউনলোড করুন। দ্রুত, নিরাপদ এবং সুশৃঙ্খল মোবাইল প্ল্যাটফর্ম।" />
+  <meta name="keywords" content="My Profit, মাই প্রফিট, My Profit APK, My Profit Download, Android App Download, Official App" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="মাই প্রফিট (My Profit) — অফিসিয়াল অ্যাপ ডাউনলোড" />
+  <meta property="og:description" content="নিরাপদ ও দ্রুত মাই প্রফিট অ্যান্ড্রয়েড APK সরাসরি ডাউনলোড করুন।" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+  <style>
+    :root {
+      --bg-dark: #030711;
+      --bg-mid: #091224;
+      --gold: #ffd13b;
+      --gold-deep: #ff9900;
+      --gold-grad: linear-gradient(135deg, #ffe77a 0%, #ffc414 48%, #ff9500 100%);
+      --cyan: #18e6ff;
+      --emerald: #22c55e;
+      --red-mark: #ef4444;
+      --text-main: #f8fafc;
+      --text-muted: #cbd5e1;
+      --glass: rgba(11, 20, 38, 0.84);
+      --glass-border: rgba(255, 255, 255, 0.1);
+      --border-glow: rgba(255, 209, 59, 0.45);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      width: 100%;
+      font-family: 'Hind Siliguri', 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif;
+      color: var(--text-main);
+      background:
+        radial-gradient(circle at 12% 8%, rgba(24, 230, 255, 0.16), transparent 40%),
+        radial-gradient(circle at 88% 14%, rgba(255, 209, 59, 0.18), transparent 44%),
+        radial-gradient(circle at 50% 92%, rgba(34, 197, 94, 0.09), transparent 55%),
+        linear-gradient(165deg, #081226 0%, var(--bg-mid) 52%, var(--bg-dark) 100%);
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+      background-size: 28px 28px;
+      mask-image: radial-gradient(circle at 50% 25%, black 15%, transparent 82%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .page-wrap {
+      position: relative;
+      z-index: 1;
+      max-width: 472px;
+      margin: 0 auto;
+      padding: 15px 14px 44px 14px;
+    }
+
+    /* টপ ট্রাস্ট বার */
+    .top-trust-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: rgba(5, 11, 24, 0.88);
+      border: 1px solid rgba(24, 230, 255, 0.28);
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-size: 11.5px;
+      font-weight: 700;
+      margin-bottom: 13px;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.42);
+      backdrop-filter: blur(10px);
+    }
+
+    .verified-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: #4ade80;
+    }
+
+    .live-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--gold);
+    }
+
+    .live-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #4ade80;
+      box-shadow: 0 0 10px #4ade80;
+      animation: pulseDot 2s infinite;
+    }
+
+    @keyframes pulseDot {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.3); opacity: 0.65; }
+    }
+
+    /* ব্যানার স্লাইডার */
+    .banner-slider-box {
+      position: relative;
+      border-radius: 24px;
+      overflow: hidden;
+      margin-bottom: 14px;
+      border: 1.5px solid rgba(255, 209, 59, 0.38);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.62);
+      background: #070f21;
+    }
+
+    .banner-track {
+      display: flex;
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+      width: 100%;
+    }
+
+    .banner-slide {
+      min-width: 100%;
+      padding: 18px 16px 34px 16px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 134px;
+    }
+
+    .slide-content {
+      flex: 1;
+      z-index: 2;
+    }
+
+    .slide-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 10px;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: rgba(255, 209, 59, 0.16);
+      border: 1px solid rgba(255, 209, 59, 0.45);
+      color: var(--gold);
+      margin-bottom: 6px;
+      letter-spacing: 0.4px;
+    }
+
+    .slide-title {
+      margin: 0 0 5px 0;
+      font-size: 16.5px;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.3;
+    }
+
+    .slide-desc {
+      margin: 0;
+      font-size: 12px;
+      color: #cbd5e1;
+      line-height: 1.48;
+    }
+
+    .slide-art {
+      width: 70px;
+      height: 70px;
+      border-radius: 22px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 209, 59, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.42);
+      z-index: 2;
+    }
+
+    .slider-nav-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-60%);
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      background: rgba(5, 10, 22, 0.65);
+      color: #f8fafc;
+      font-size: 11px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      z-index: 5;
+      opacity: 0.85;
+      transition: all 0.2s ease;
+    }
+
+    .slider-nav-btn:hover {
+      opacity: 1;
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    .slider-prev { left: 8px; }
+    .slider-next { right: 8px; }
+
+    .slider-controls {
+      position: absolute;
+      bottom: 10px;
+      left: 0;
+      right: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      z-index: 5;
+      padding: 0 12px;
+    }
+
+    .slider-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.28);
+      border: none;
+      padding: 0;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .slider-dot.active {
+      width: 22px;
+      background: var(--gold);
+    }
+
+    .slider-progress-track {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 2.5px;
+      background: rgba(255, 255, 255, 0.08);
+      z-index: 6;
+    }
+
+    .slider-progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--gold-grad);
+      transition: width 0.1s linear;
+    }
+
+    /* ডাইনামিক রেফার কোড কার্ড */
+    .ref-banner {
+      background: linear-gradient(135deg, rgba(255, 209, 59, 0.13), rgba(24, 230, 255, 0.09));
+      border: 1px dashed rgba(255, 209, 59, 0.55);
+      border-radius: 18px;
+      padding: 12px 14px;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      backdrop-filter: blur(8px);
+    }
+
+    .ref-info-label {
+      font-size: 11px;
+      color: #cbd5e1;
+      font-weight: 600;
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    .ref-code-text {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 15.5px;
+      font-weight: 800;
+      color: var(--gold);
+      letter-spacing: 0.7px;
+    }
+
+    .copy-ref-btn {
+      background: var(--gold-grad);
+      color: #050a14;
+      border: none;
+      border-radius: 12px;
+      padding: 9px 13px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+      box-shadow: 0 6px 16px rgba(255, 149, 0, 0.32);
+      transition: transform 0.15s ease;
+    }
+
+    .copy-ref-btn:active {
+      transform: scale(0.96);
+    }
+
+    /* হিরো কার্ড */
+    .hero-card {
+      position: relative;
+      background: linear-gradient(155deg, rgba(22, 36, 80, 0.9), rgba(8, 15, 30, 0.97));
+      border: 1.5px solid var(--border-glow);
+      border-radius: 28px;
+      padding: 26px 18px 22px 18px;
+      text-align: center;
+      box-shadow: 0 24px 54px rgba(0, 0, 0, 0.68), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(14px);
+      overflow: hidden;
+    }
+
+    .hero-card::before {
+      content: "";
+      position: absolute;
+      top: -75px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 280px;
+      height: 170px;
+      background: radial-gradient(circle, rgba(255, 209, 59, 0.24), transparent 72%);
+      pointer-events: none;
+    }
+
+    .app-icon-orbit {
+      position: relative;
+      width: 106px;
+      height: 106px;
+      margin: 0 auto 13px auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .orbit-ring {
+      position: absolute;
+      inset: 0;
+      border-radius: 32px;
+      border: 2px solid transparent;
+      border-top-color: var(--gold);
+      border-right-color: var(--cyan);
+      animation: spinSlow 7.5s linear infinite;
+    }
+
+    .orbit-ring-inner {
+      position: absolute;
+      inset: 8px;
+      border-radius: 26px;
+      border: 1px dashed rgba(255, 209, 59, 0.36);
+      animation: spinReverse 12s linear infinite;
+    }
+
+    @keyframes spinSlow {
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes spinReverse {
+      to { transform: rotate(-360deg); }
+    }
+
+    .app-icon-box {
+      width: 80px;
+      height: 80px;
+      border-radius: 23px;
+      background: linear-gradient(145deg, rgba(255, 224, 71, 0.22), rgba(5, 10, 20, 0.96));
+      border: 1.5px solid rgba(255, 209, 59, 0.68);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 36px;
+      color: var(--gold);
+      box-shadow: 0 12px 28px rgba(255, 149, 0, 0.35);
+      z-index: 2;
+    }
+
+    .pro-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 209, 59, 0.14);
+      border: 1px solid rgba(255, 209, 59, 0.42);
+      color: var(--gold);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 10.5px;
+      font-weight: 800;
+      padding: 4px 13px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+      letter-spacing: 0.45px;
+    }
+
+    .app-title {
+      margin: 0 0 6px 0;
+      font-size: 30px;
+      font-weight: 700;
+      line-height: 1.2;
+      background: var(--gold-grad);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .app-sub {
+      margin: 0 0 15px 0;
+      font-size: 13.5px;
+      line-height: 1.58;
+      color: var(--text-muted);
+    }
+
+    .assurance-strip {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 7px;
+      margin-bottom: 16px;
+    }
+
+    .assurance-chip {
+      background: rgba(5, 11, 24, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      border-radius: 11px;
+      padding: 5px 10px;
+      font-size: 11px;
+      font-weight: 600;
+      color: #e2e8f0;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .assurance-chip i {
+      color: #4ade80;
+    }
+
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .stat-box {
+      background: rgba(5, 11, 24, 0.76);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 16px;
+      padding: 11px 6px;
+    }
+
+    .stat-num {
+      font-family: 'Plus Jakarta Sans', 'Hind Siliguri', sans-serif;
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--cyan);
+      display: block;
+    }
+
+    .stat-box:nth-child(2) .stat-num {
+      color: var(--gold);
+    }
+
+    .stat-box:nth-child(3) .stat-num {
+      color: #4ade80;
+    }
+
+    .stat-lbl {
+      font-size: 11px;
+      color: #94a3b8;
+      margin-top: 2px;
+      display: block;
+      font-weight: 600;
+    }
+
+    /* উন্নত ডাউনলোড বাটন ও অপশন বক্স */
+    .dl-btn {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      padding: 16px 20px;
+      border-radius: 17px;
+      text-decoration: none;
+      font-family: inherit;
+      font-size: 16.5px;
+      font-weight: 700;
+      color: #050a14;
+      background: var(--gold-grad);
+      box-shadow: 0 12px 30px rgba(255, 149, 0, 0.42);
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .dl-btn::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 65%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.55), transparent);
+      transform: skewX(-22deg);
+      animation: shineSweep 4s infinite;
+    }
+
+    @keyframes shineSweep {
+      0% { left: -120%; }
+      60%, 100% { left: 160%; }
+    }
+
+    .dl-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 15px 34px rgba(255, 149, 0, 0.56);
+    }
+
+    .dl-btn:active {
+      transform: scale(0.98);
+    }
+
+    .dl-tools-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .dl-sub-btn {
+      background: rgba(5, 11, 24, 0.78);
+      border: 1px solid rgba(24, 230, 255, 0.28);
+      color: #e2e8f0;
+      border-radius: 13px;
+      padding: 10px;
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      text-decoration: none;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .dl-sub-btn:hover {
+      border-color: rgba(24, 230, 255, 0.55);
+      background: rgba(15, 25, 48, 0.9);
+    }
+
+    .dl-progress-wrap {
+      display: none;
+      margin-top: 12px;
+      background: rgba(5, 11, 24, 0.82);
+      border: 1px solid rgba(24, 230, 255, 0.3);
+      border-radius: 15px;
+      padding: 11px 13px;
+      text-align: left;
+    }
+
+    .dl-progress-top {
+      display: flex;
+      justify-content: space-between;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--cyan);
+      margin-bottom: 6px;
+    }
+
+    .dl-bar-bg {
+      width: 100%;
+      height: 7px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      overflow: hidden;
+    }
+
+    .dl-bar-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--cyan), var(--gold));
+      transition: width 0.28s ease;
+    }
+
+    .dl-feedback {
+      display: none;
+      margin-top: 10px;
+      background: rgba(34, 197, 94, 0.14);
+      border: 1px solid rgba(74, 222, 128, 0.45);
+      color: #86efac;
+      padding: 11px 13px;
+      border-radius: 14px;
+      font-size: 12px;
+      font-weight: 600;
+      text-align: left;
+      line-height: 1.5;
+    }
+
+    .meta-line {
+      margin-top: 13px;
+      font-size: 12px;
+      color: #94a3b8;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 9px;
+      font-weight: 600;
+    }
+
+    .meta-line span {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    /* সেকশন কার্ড */
+    .section-card {
+      margin-top: 14px;
+      background: var(--glass);
+      border: 1px solid var(--glass-border);
+      border-radius: 24px;
+      padding: 17px 15px;
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.45);
+      backdrop-filter: blur(12px);
+    }
+
+    .section-heading {
+      margin: 0 0 13px 0;
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--gold);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .story-box {
+      background: linear-gradient(160deg, rgba(15, 23, 42, 0.92), rgba(5, 11, 24, 0.94));
+      border: 1px solid rgba(255, 209, 59, 0.22);
+      border-radius: 17px;
+      padding: 14px;
+      font-size: 13px;
+      line-height: 1.68;
+      color: #e2e8f0;
+    }
+
+    .story-box p {
+      margin: 0 0 10px 0;
+    }
+
+    .story-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    .story-highlight {
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .journey-pills {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .journey-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(24, 230, 255, 0.16);
+      border-radius: 13px;
+      padding: 10px 11px;
+      font-size: 12px;
+      color: #cbd5e1;
+      line-height: 1.48;
+    }
+
+    .journey-item i {
+      color: var(--cyan);
+      font-size: 15px;
+      width: 20px;
+      text-align: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    .feat-item {
+      background: rgba(5, 11, 24, 0.68);
+      border: 1px solid rgba(24, 230, 255, 0.16);
+      border-radius: 16px;
+      padding: 12px 11px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .feat-item:hover {
+      transform: translateY(-2px);
+      border-color: rgba(255, 209, 59, 0.35);
+    }
+
+    .feat-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 11px;
+      background: rgba(24, 230, 255, 0.14);
+      color: var(--cyan);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+
+    .feat-title {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #ffffff;
+      margin: 0 0 3px 0;
+    }
+
+    .feat-desc {
+      font-size: 11px;
+      color: #94a3b8;
+      margin: 0;
+      line-height: 1.42;
+    }
+
+    /* মার্ক করা ভিজ্যুয়াল ইনস্টল গাইড ও সমস্যা সমাধান */
+    .visual-guide-box {
+      background: rgba(5, 11, 24, 0.78);
+      border: 1px solid rgba(24, 230, 255, 0.22);
+      border-radius: 17px;
+      padding: 12px;
+      margin-bottom: 12px;
+    }
+
+    .guide-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+
+    .guide-tab-btn {
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: #cbd5e1;
+      border-radius: 11px;
+      padding: 8px 6px;
+      font-family: inherit;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .guide-tab-btn.active {
+      background: var(--gold-grad);
+      color: #050a14;
+      border-color: transparent;
+    }
+
+    .mockup-screen {
+      position: relative;
+      background: #0c162b;
+      border: 1.5px solid rgba(255, 255, 255, 0.14);
+      border-radius: 16px;
+      padding: 14px 13px;
+      font-size: 12px;
+      color: #e2e8f0;
+    }
+
+    .mark-box {
+      border: 2px solid var(--red-mark);
+      background: rgba(239, 68, 68, 0.12);
+      border-radius: 12px;
+      padding: 10px 11px;
+      position: relative;
+      margin-top: 10px;
+      box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.16);
+    }
+
+    .mark-tag {
+      position: absolute;
+      top: -10px;
+      right: 10px;
+      background: var(--red-mark);
+      color: #ffffff;
+      font-size: 10px;
+      font-weight: 800;
+      padding: 1px 8px;
+      border-radius: 999px;
+      letter-spacing: 0.3px;
+    }
+
+    .toggle-pill-on {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(34, 197, 94, 0.2);
+      border: 1px solid #4ade80;
+      color: #86efac;
+      font-weight: 800;
+      font-size: 11px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      flex-shrink: 0;
+    }
+
+    .step-list {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .step-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      background: rgba(5, 11, 24, 0.62);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 15px;
+      padding: 11px 12px;
+    }
+
+    .step-badge {
+      width: 24px;
+      height: 24px;
+      border-radius: 8px;
+      background: var(--gold-grad);
+      color: #050a14;
+      font-size: 12px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .step-text {
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .step-text b {
+      color: #ffffff;
+    }
+
+    .footer-note {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 11.5px;
+      color: #64748b;
+      line-height: 1.55;
+      font-weight: 600;
+    }
+  </style>
 </head>
 <body>
-
-    <div class="card">
-        <div class="app-icon">💰</div> 
-        <h2>মাই প্রফিট</h2>
-        <p>নিরাপদে এবং দ্রুত আপনার অ্যাপটি ডাউনলোড করতে নিচের বাটনে ক্লিক করুন।</p>
-        
-        <a href="MyWebApp.apk" class="download-btn">ডাউনলোড এপিকে (APK)</a>
-        
-        <div class="version">ভার্সন: ১.০.০ | সাইজ: ৪.১৪ MB</div>
+  <div class="page-wrap">
+    <!-- টপ ট্রাস্ট বার -->
+    <div class="top-trust-bar">
+      <span class="verified-pill"><i class="fas fa-shield-check"></i> অফিসিয়াল ভেরিফায়েড APK</span>
+      <span class="live-pill"><span class="live-dot"></span> সার্ভার সক্রিয়</span>
     </div>
 
+    <!-- প্রিমিয়াম ব্যানার স্লাইডার -->
+    <div class="banner-slider-box" id="bannerSliderBox">
+      <div class="banner-track" id="bannerTrack"></div>
+      <button type="button" class="slider-nav-btn slider-prev" aria-label="পূর্ববর্তী স্লাইড" onclick="manualSlide(-1)">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+      <button type="button" class="slider-nav-btn slider-next" aria-label="পরবর্তী স্লাইড" onclick="manualSlide(1)">
+        <i class="fas fa-chevron-right"></i>
+      </button>
+      <div class="slider-controls" id="sliderDots"></div>
+      <div class="slider-progress-track">
+        <div class="slider-progress-fill" id="sliderProgressFill"></div>
+      </div>
+    </div>
+
+    <!-- ডাইনামিক ইউজার রেফার কোড বক্স -->
+    <div class="ref-banner" id="refBannerBox">
+      <div>
+        <span class="ref-info-label" id="refBannerLabel"><i class="fas fa-ticket-alt" style="color:var(--gold);"></i> রেফারেল ইনভাইট কোড (রেজিস্ট্রেশনে ব্যবহার করুন)</span>
+        <span class="ref-code-text" id="activeRefCode">MYPROFIT</span>
+      </div>
+      <button type="button" class="copy-ref-btn" id="copyRefBtn" onclick="copyReferralCode()">
+        <i class="fas fa-copy"></i> <span id="copyBtnLabel">কপি কোড</span>
+      </button>
+    </div>
+
+    <!-- মূল হিরো কার্ড -->
+    <div class="hero-card">
+      <div class="app-icon-orbit">
+        <div class="orbit-ring"></div>
+        <div class="orbit-ring-inner"></div>
+        <div class="app-icon-box">
+          <i class="fas fa-crown"></i>
+        </div>
+      </div>
+
+      <div class="pro-tag"><i class="fas fa-gem"></i> MY PROFIT • OFFICIAL RELEASE</div>
+      <h1 class="app-title">মাই প্রফিট</h1>
+      <p class="app-sub">
+        আধুনিক ইন্টারফেস, দ্রুত পারফরম্যান্স এবং স্মার্ট ফিচারসমৃদ্ধ অফিসিয়াল অ্যান্ড্রয়েড অ্যাপ। সরাসরি ডাউনলোড লিংক থেকে সহজেই সংগ্রহ করুন।
+      </p>
+
+      <div class="assurance-strip">
+        <span class="assurance-chip"><i class="fas fa-check-circle"></i> সরাসরি APK ফাইল</span>
+        <span class="assurance-chip"><i class="fas fa-check-circle"></i> সহজ ইনস্টলেশন</span>
+        <span class="assurance-chip"><i class="fas fa-check-circle"></i> মোবাইল অপ্টিমাইজড</span>
+      </div>
+
+      <div class="stats-row">
+        <div class="stat-box">
+          <span class="stat-num" id="liveDownloadCount">১২,৪৮০+</span>
+          <span class="stat-lbl">ডাউনলোড</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">4.9 ★</span>
+          <span class="stat-lbl">ইউজার রেটিং</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num">১০০%</span>
+          <span class="stat-lbl">অফিসিয়াল রিলিজ</span>
+        </div>
+      </div>
+
+      <a href="MyWebApp.apk" download="MyProfit.apk" rel="noopener noreferrer" class="dl-btn" id="mainDownloadBtn" onclick="handleDownloadClick()">
+        <i class="fas fa-download"></i>
+        <span>এখনই APK ডাউনলোড করুন</span>
+      </a>
+
+      <div class="dl-tools-row">
+        <button type="button" class="dl-sub-btn" onclick="copyDownloadLink()">
+          <i class="fas fa-link" style="color:var(--cyan);"></i> <span id="copyLinkLabel">লিংক কপি করুন</span>
+        </button>
+        <button type="button" class="dl-sub-btn" onclick="scrollToInstallGuide()">
+          <i class="fas fa-wrench" style="color:var(--gold);"></i> ইনস্টল সাহায্য
+        </button>
+      </div>
+
+      <div class="dl-progress-wrap" id="dlProgressWrap">
+        <div class="dl-progress-top">
+          <span id="dlStatusText">প্যাকেজ প্রস্তুত হচ্ছে...</span>
+          <span id="dlPercentText">0%</span>
+        </div>
+        <div class="dl-bar-bg">
+          <div class="dl-bar-fill" id="dlBarFill"></div>
+        </div>
+      </div>
+
+      <div class="dl-feedback" id="dlFeedbackBox">
+        <i class="fas fa-check-circle"></i> আপনার ডাউনলোড শুরু হয়েছে! ডাউনলোড সম্পন্ন হলে ফাইল ম্যানেজার বা নোটিফিকেশন বার থেকে <b id="feedbackFileName">MyProfit.apk</b> ট্যাপ করে ইনস্টল করুন।
+      </div>
+
+      <div class="meta-line">
+        <span><i class="fab fa-android" style="color:#4ade80;"></i> Android 6.0+</span>
+        <span>•</span>
+        <span><i class="fas fa-code-branch" style="color:var(--gold);"></i> ভার্সন ১.০</span>
+        <span>•</span>
+        <span><i class="fas fa-lock" style="color:var(--cyan);"></i> ডিরেক্ট রিলিজ</span>
+      </div>
+    </div>
+
+    <!-- প্ল্যাটফর্ম গল্প ও ব্যবহার অভিজ্ঞতা -->
+    <div class="section-card">
+      <h2 class="section-heading"><i class="fas fa-book-open"></i> কীভাবে কাজ করে মাই প্রফিট?</h2>
+      <div class="story-box">
+        <p>
+          প্রতিদিন অবসর সময়ে অনেকেই স্মার্টফোন ব্যবহার করে সুশৃঙ্খলভাবে ডিজিটাল সুযোগ ও রেফারেল কার্যক্রম পরিচালনা করতে চান, কিন্তু অস্পষ্ট নিয়ম বা জটিল ইন্টারফেসের কারণে অনেকেই শুরু করতে পারেন না। <span class="story-highlight">মাই প্রফিট (My Profit)</span> তৈরি করা হয়েছে সেই জটিলতা দূর করে একটি পরিচ্ছন্ন ও বিশ্বাসযোগ্য মোবাইল অভিজ্ঞতা দেওয়ার জন্য।
+        </p>
+        <p>
+          অ্যাপটিতে যুক্ত হওয়ার পর আপনি একটি সুসংগঠিত ড্যাশবোর্ড পাবেন—যেখানে আপনার প্রোফাইল, রেফারেল নেটওয়ার্ক, দৈনন্দিন কার্যক্রম এবং ব্যালেন্স স্ট্যাটাস সবকিছু স্পষ্টভাবে দেখা যায়।
+        </p>
+
+        <div class="journey-pills">
+          <div class="journey-item">
+            <i class="fas fa-user-plus"></i>
+            <span><b>ধাপ ১:</b> অ্যাপ ইনস্টল করে প্রয়োজনীয় তথ্য দিয়ে সহজেই অ্যাকাউন্ট তৈরি করুন।</span>
+          </div>
+          <div class="journey-item">
+            <i class="fas fa-diagram-project"></i>
+            <span><b>ধাপ ২:</b> ড্যাশবোর্ডের অপশন ও রেফারেল কোড ব্যবহার করে আপনার টিম ও কার্যক্রম এগিয়ে নিন।</span>
+          </div>
+          <div class="journey-item">
+            <i class="fas fa-receipt"></i>
+            <span><b>ধাপ ৩:</b> অ্যাপের ভেতর থেকেই আপনার প্রতিটি কার্যক্রমের স্বচ্ছ হিসাব ও আপডেট দেখুন।</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ফিচার সেকশন -->
+    <div class="section-card">
+      <h2 class="section-heading"><i class="fas fa-sparkles"></i> কেন মাই প্রফিট আলাদা?</h2>
+      <div class="feature-grid">
+        <div class="feat-item">
+          <div class="feat-icon"><i class="fas fa-bolt"></i></div>
+          <h3 class="feat-title">আল্ট্রা ফাস্ট স্পিড</h3>
+          <p class="feat-desc">হালকা ও অপ্টিমাইজড কাঠামোতে দ্রুত লোডিং ও স্মুথ অভিজ্ঞতা।</p>
+        </div>
+        <div class="feat-item">
+          <div class="feat-icon" style="color:var(--gold); background:rgba(255,209,59,0.14);"><i class="fas fa-user-shield"></i></div>
+          <h3 class="feat-title">প্রিমিয়াম সিকিউরিটি</h3>
+          <p class="feat-desc">সুরক্ষিত সেশন ও নির্ভরযোগ্য ড্যাশবোর্ড কাঠামো।</p>
+        </div>
+        <div class="feat-item">
+          <div class="feat-icon" style="color:#4ade80; background:rgba(34,197,94,0.14);"><i class="fas fa-mobile-screen-button"></i></div>
+          <h3 class="feat-title">মোবাইল রেসপন্সিভ</h3>
+          <p class="feat-desc">যেকোনো স্মার্টফোন স্ক্রিনে নিখুঁতভাবে মানানসই ডিজাইন।</p>
+        </div>
+        <div class="feat-item">
+          <div class="feat-icon" style="color:#c084fc; background:rgba(192,132,252,0.14);"><i class="fas fa-headset"></i></div>
+          <h3 class="feat-title">সহজ ব্যবহার</h3>
+          <p class="feat-desc">পরিচ্ছন্ন মেনু ও স্পষ্ট নির্দেশনায় যে কেউ সহজে ব্যবহার করতে পারবেন।</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ইনস্টল সমস্যা সমাধান ও মার্ক করা ভিজ্যুয়াল গাইড -->
+    <div class="section-card" id="installGuideSection">
+      <h2 class="section-heading"><i class="fas fa-shield-halved"></i> ইনস্টল সমস্যা সমাধান ও অনুমতি গাইড</h2>
+
+      <div class="visual-guide-box">
+        <div class="guide-tabs">
+          <button type="button" class="guide-tab-btn active" onclick="switchGuideTab(0)">১. অনুমতি দিন</button>
+          <button type="button" class="guide-tab-btn" onclick="switchGuideTab(1)">২. ফাইল খুঁজুন</button>
+          <button type="button" class="guide-tab-btn" onclick="switchGuideTab(2)">৩. ইনস্টল সম্পন্ন</button>
+        </div>
+
+        <div class="mockup-screen" id="guideScreenBox">
+          <!-- JS দিয়ে মার্ক করা স্ক্রিন গাইড রেন্ডার হবে -->
+        </div>
+      </div>
+
+      <div class="step-list">
+        <div class="step-row">
+          <span class="step-badge">১</span>
+          <div class="step-text"><b>ইনস্টল ব্লক হলে:</b> ব্রাউজার থেকে প্রথমবার APK ইনস্টল করলে <b>“Install unknown apps”</b> সতর্কতা আসতে পারে। এখানে <b>Settings</b>-এ গিয়ে <b>“Allow from this source”</b> অন করুন।</div>
+        </div>
+        <div class="step-row">
+          <span class="step-badge">২</span>
+          <div class="step-text"><b>ডাউনলোড না দেখালে:</b> ব্রাউজারের উপরের ডানদিকের <b>⋮ (Three Dots) → Downloads</b> অথবা ফোনের <b>File Manager → Downloads</b> ফোল্ডারে গিয়ে <b class="js-apk-name">MyProfit.apk</b> চাপুন।</div>
+        </div>
+        <div class="step-row">
+          <span class="step-badge">৩</span>
+          <div class="step-text"><b>অসম্পূর্ণ ফাইলের সমস্যা:</b> ইন্টারনেট সংযোগ বিচ্ছিন্ন হলে ফাইল অসম্পূর্ণ থাকতে পারে। তাই ডাউনলোড পুরো ১০০% শেষ হওয়ার পর <b>Install</b> বাটনে চাপ দিন।</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-note">
+      © ২০২৬ মাই প্রফিট (My Profit) • অফিসিয়াল ডাউনলোড পোর্টাল
+    </div>
+  </div>
+
+  <script>
+    'use strict';
+
+    // সাধারণ কপি/ইনস্পেক্ট শর্টকাট প্রতিরোধ
+    document.addEventListener('contextmenu', function (e) {
+      e.preventDefault();
+    });
+
+    document.addEventListener('keydown', function (e) {
+      const key = (e.key || '').toUpperCase();
+      if (
+        e.keyCode === 123 ||
+        (e.ctrlKey && e.shiftKey && ['I', 'J', 'C'].includes(key)) ||
+        (e.ctrlKey && key === 'U')
+      ) {
+        e.preventDefault();
+      }
+    });
+
+    // =========================================================================
+    // প্রয়োজন অনুযায়ী নিচের APK তথ্য ও অটো-বৃদ্ধির সেটিংস বদলে নিতে পারেন
+    // =========================================================================
+    const PORTAL_CONFIG = {
+      apkHref: 'MyWebApp.apk',
+      apkDownloadName: 'MyProfit.apk',
+      baseDownloadCount: 12480,
+      defaultRefCode: 'MYPROFIT',
+
+      // দিন দিন স্বয়ংক্রিয়ভাবে বাড়ার সেটিংস:
+      launchDate: '2026-12-01', // শুরু তারিখ (YYYY-MM-DD)
+      dailyIncreasePerDay: 85, // প্রতি দিন কত করে বাড়বে
+
+      // পেজ খোলা থাকলে নির্দিষ্ট সময় পর পর বাড়ার সেটিংস:
+      intervalSeconds: 10,     // কত সেকেন্ড পর পর বাড়বে (যেমন 2, 5, 10 বা 600)
+      intervalIncrease: 1      // প্রতিবার কত করে বাড়বে
+    };
+
+    (function applyPortalConfig() {
+      const dlBtn = document.getElementById('mainDownloadBtn');
+      if (dlBtn) {
+        dlBtn.setAttribute('href', PORTAL_CONFIG.apkHref);
+        dlBtn.setAttribute('download', PORTAL_CONFIG.apkDownloadName);
+      }
+      const fbName = document.getElementById('feedbackFileName');
+      if (fbName) fbName.textContent = PORTAL_CONFIG.apkDownloadName;
+
+      document.querySelectorAll('.js-apk-name').forEach(function (el) {
+        el.textContent = PORTAL_CONFIG.apkDownloadName;
+      });
+    })();
+
+    // =========================================================================
+    // ব্যানার স্লাইডার ও রোটেটিং অফার/ফিচার কার্ড
+    // =========================================================================
+    (function buildBannerSlider() {
+      const now = new Date();
+      const daySeed = Math.floor(now.getTime() / 86400000);
+
+      const themes = [
+        'linear-gradient(135deg, #172554 0%, #091326 62%, #1e1b4b 100%)',
+        'linear-gradient(135deg, #064e3b 0%, #091326 62%, #134e4a 100%)',
+        'linear-gradient(135deg, #451a03 0%, #0f172a 60%, #1e293b 100%)',
+        'linear-gradient(135deg, #3b0764 0%, #091326 62%, #172554 100%)',
+        'linear-gradient(135deg, #0c4a6e 0%, #050a14 65%, #1e1b4b 100%)'
+      ];
+
+      const badges = [
+        'OFFICIAL PORTAL', 'TEAM & REFERRAL', 'SMART DASHBOARD',
+        'FAST EXPERIENCE', 'VERIFIED BUILD', 'USER SUPPORT'
+      ];
+
+      const titles = [
+        'স্মার্ট মোবাইল ড্যাশবোর্ড',
+        'রেফারেল টিম সম্প্রসারণ',
+        'দ্রুত প্রোফাইল ও ব্যালেন্স ভিউ',
+        'প্রিমিয়াম গোল্ড ইন্টারফেস',
+        'দৈনন্দিন অ্যাক্টিভিটি ট্র্যাকার',
+        'সহজ ইনভাইট ও শেয়ার সিস্টেম'
+      ];
+
+      const descriptions = [
+        'হাতের স্মার্টফোন থেকেই আপনার প্রোফাইল, ব্যালেন্স ও দৈনন্দিন কার্যক্রম পরিচালনা করুন এক জায়গায়।',
+        'আপনার নিজস্ব রেফার কোড বন্ধুদের সাথে শেয়ার করুন এবং অ্যাপের ভেতরেই নেটওয়ার্ক অগ্রগতি দেখুন।',
+        'জটিল কোনো ঝামেলা ছাড়াই পরিচ্ছন্ন ড্যাশবোর্ড ও স্পষ্ট স্ট্যাটাস আপডেট পান যেকোনো সময়।',
+        'ডার্ক ও গোল্ডেন প্রিমিয়াম ডিজাইনে পরিচ্ছন্ন মেনু ও সহজ নেভিগেশন উপভোগ করুন।',
+        'আপনার প্রতিটি কার্যক্রমের হিসাব ও ইতিহাস সহজেই খুঁজে পাবেন সুশৃঙ্খল প্যানেলে।',
+        'নতুন সদস্য যুক্ত করার সহজ প্রক্রিয়া ও স্পষ্ট নির্দেশনায় সবাই দ্রুত মানিয়ে নিতে পারবেন।'
+      ];
+
+      const svgArtworks = [
+        '<svg width="38" height="38" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="20" stroke="#ffd13b" stroke-width="2.5"/><path d="M14 29L20 18L24 25L28 18L34 29H14Z" fill="#ffd13b"/></svg>',
+        '<svg width="38" height="38" viewBox="0 0 48 48" fill="none"><rect x="8" y="10" width="32" height="28" rx="8" stroke="#18e6ff" stroke-width="2.5"/><path d="M16 28L22 22L26 26L33 18" stroke="#4ade80" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+        '<svg width="38" height="38" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="17" r="7" stroke="#ffd13b" stroke-width="2.5"/><path d="M11 37C11 31.477 16.82 27 24 27C31.18 27 37 31.477 37 37" stroke="#18e6ff" stroke-width="2.5" stroke-linecap="round"/></svg>',
+        '<svg width="38" height="38" viewBox="0 0 48 48" fill="none"><path d="M24 6L38 12V23C38 32.1 32.03 40.3 24 43C15.97 40.3 10 32.1 10 23V12L24 6Z" stroke="#4ade80" stroke-width="2.5"/><path d="M18 24L22 28L30 20" stroke="#4ade80" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+      ];
+
+      const slideCount = 6;
+      const slideDuration = 3800;
+      const track = document.getElementById('bannerTrack');
+      const dotsWrap = document.getElementById('sliderDots');
+      const progressFill = document.getElementById('sliderProgressFill');
+      if (!track || !dotsWrap) return;
+
+      let slidesHtml = '';
+      let dotsHtml = '';
+
+      for (let i = 0; i < slideCount; i++) {
+        const idx = daySeed + i;
+        slidesHtml +=
+          '<div class="banner-slide" style="background:' + themes[idx % themes.length] + ';">' +
+            '<div class="slide-content">' +
+              '<span class="slide-badge"><i class="fas fa-bolt"></i> ' + badges[(idx * 3) % badges.length] + '</span>' +
+              '<h2 class="slide-title">' + titles[(idx * 5) % titles.length] + '</h2>' +
+              '<p class="slide-desc">' + descriptions[(idx * 7) % descriptions.length] + '</p>' +
+            '</div>' +
+            '<div class="slide-art">' + svgArtworks[(idx * 2) % svgArtworks.length] + '</div>' +
+          '</div>';
+
+        dotsHtml +=
+          '<button type="button" class="slider-dot' + (i === 0 ? ' active' : '') + '" aria-label="স্লাইড ' + (i + 1) + '" onclick="goToSlide(' + i + ')"></button>';
+      }
+
+      track.innerHTML = slidesHtml;
+      dotsWrap.innerHTML = dotsHtml;
+
+      let currentSlide = 0;
+      let elapsed = 0;
+      const dotEls = document.querySelectorAll('.slider-dot');
+
+      window.goToSlide = function (index) {
+        currentSlide = (index + slideCount) % slideCount;
+        elapsed = 0;
+        if (progressFill) progressFill.style.width = '0%';
+        track.style.transform = 'translateX(-' + (currentSlide * 100) + '%)';
+        dotEls.forEach(function (dot, i) {
+          dot.classList.toggle('active', i === currentSlide);
+        });
+      };
+
+      window.manualSlide = function (delta) {
+        window.goToSlide(currentSlide + delta);
+      };
+
+      const tickMs = 80;
+      setInterval(function () {
+        elapsed += tickMs;
+        if (progressFill) {
+          const pct = Math.min(100, (elapsed / slideDuration) * 100);
+          progressFill.style.width = pct + '%';
+        }
+        if (elapsed >= slideDuration) {
+          window.goToSlide(currentSlide + 1);
+        }
+      }, tickMs);
+
+      const box = document.getElementById('bannerSliderBox');
+      let startX = 0;
+      if (box) {
+        box.addEventListener('touchstart', function (e) {
+          startX = e.changedTouches[0].screenX;
+        }, { passive: true });
+
+        box.addEventListener('touchend', function (e) {
+          const diff = startX - e.changedTouches[0].screenX;
+          if (Math.abs(diff) > 35) {
+            window.goToSlide(diff > 0 ? currentSlide + 1 : currentSlide - 1);
+          }
+        }, { passive: true });
+      }
+    })();
+
+    // =========================================================================
+    // মার্ক করা ভিজ্যুয়াল ইনস্টল গাইড ট্যাব
+    // =========================================================================
+    const guideScreens = [
+      '<div style="font-weight:700; color:#ffd13b; margin-bottom:5px;"><i class="fas fa-lock-open"></i> ব্রাউজার অনুমতি (Unknown Sources)</div>' +
+      '<div style="color:#94a3b8; font-size:11.5px;">ফোনে প্রথমবার APK ওপেন করলে এই স্ক্রিন আসতে পারে:</div>' +
+      '<div class="mark-box">' +
+        '<span class="mark-tag">এখানে চাপুন</span>' +
+        '<div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">' +
+          '<div><b>Allow from this source</b><div style="font-size:11px; color:#cbd5e1;">Chrome / Browser থেকে ইনস্টল চালু করুন</div></div>' +
+          '<span class="toggle-pill-on"><i class="fas fa-toggle-on"></i> ON</span>' +
+        '</div>' +
+      '</div>',
+
+      '<div style="font-weight:700; color:#18e6ff; margin-bottom:5px;"><i class="fas fa-folder-open"></i> ডাউনলোড ফোল্ডার থেকে ফাইল নির্বাচন</div>' +
+      '<div style="color:#94a3b8; font-size:11.5px;">ডাউনলোড শেষ হলে ফাইল না পেলে এই পথে যান:</div>' +
+      '<div class="mark-box">' +
+        '<span class="mark-tag">ফাইল ট্যাপ করুন</span>' +
+        '<div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">' +
+          '<div><i class="fab fa-android" style="color:#4ade80;"></i> <b>' + PORTAL_CONFIG.apkDownloadName + '</b><div style="font-size:11px; color:#94a3b8;">Internal Storage → Download</div></div>' +
+          '<span style="color:#ffd13b; font-weight:800; font-size:11.5px;">Open →</span>' +
+        '</div>' +
+      '</div>',
+
+      '<div style="font-weight:700; color:#4ade80; margin-bottom:5px;"><i class="fas fa-circle-check"></i> চূড়ান্ত ইনস্টল ও অ্যাপ ওপেন</div>' +
+      '<div style="color:#94a3b8; font-size:11.5px;">ইনস্টল প্রম্পট এলে নিচের বাটনে চাপ দিন:</div>' +
+      '<div class="mark-box" style="border-color:#22c55e; background:rgba(34,197,94,0.12); box-shadow:0 0 0 3px rgba(34,197,94,0.16);">' +
+        '<span class="mark-tag" style="background:#22c55e; color:#050a14;">ইনস্টল করুন</span>' +
+        '<div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">' +
+          '<div><b>মাই প্রফিট (My Profit)</b><div style="font-size:11px; color:#cbd5e1;">Do you want to install this application?</div></div>' +
+          '<span style="background:#ffd13b; color:#050a14; font-weight:800; padding:4px 11px; border-radius:8px; font-size:11px;">INSTALL</span>' +
+        '</div>' +
+      '</div>'
+    ];
+
+    function switchGuideTab(idx) {
+      const tabs = document.querySelectorAll('.guide-tab-btn');
+      const box = document.getElementById('guideScreenBox');
+      tabs.forEach(function (t, i) {
+        t.classList.toggle('active', i === idx);
+      });
+      if (box && guideScreens[idx]) {
+        box.innerHTML = guideScreens[idx];
+      }
+    }
+
+    switchGuideTab(0);
+
+    function scrollToInstallGuide() {
+      const sec = document.getElementById('installGuideSection');
+      if (sec) {
+        sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    // URL থেকে ডাইনামিক ইউজার রেফারেল কোড পড়া (?ref=CODE বা ?code=CODE বা #CODE)
+    (function initReferralCode() {
+      const params = new URLSearchParams(window.location.search);
+      const hashVal = (window.location.hash || '').replace(/^#/, '').trim();
+      const rawRef = params.get('ref') || params.get('code') || params.get('invite') || hashVal;
+      const cleanRef = (rawRef || '').replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 24);
+      const codeEl = document.getElementById('activeRefCode');
+      const labelEl = document.getElementById('refBannerLabel');
+
+      if (codeEl) {
+        codeEl.textContent = cleanRef ? cleanRef.toUpperCase() : PORTAL_CONFIG.defaultRefCode;
+      }
+      if (cleanRef && labelEl) {
+        labelEl.innerHTML = '<i class="fas fa-user-check" style="color:#4ade80;"></i> ভেরিফায়েড ইনভাইট কোড পাওয়া গেছে';
+      }
+    })();
+
+    function copyTextToClipboard(text, onSuccess) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(onSuccess).catch(function () {
+          fallbackCopy(text, onSuccess);
+        });
+      } else {
+        fallbackCopy(text, onSuccess);
+      }
+    }
+
+    function fallbackCopy(text, onSuccess) {
+      const temp = document.createElement('textarea');
+      temp.value = text;
+      temp.setAttribute('readonly', '');
+      temp.style.position = 'absolute';
+      temp.style.left = '-9999px';
+      document.body.appendChild(temp);
+      temp.select();
+      try {
+        document.execCommand('copy');
+        if (onSuccess) onSuccess();
+      } catch (_) {}
+      document.body.removeChild(temp);
+    }
+
+    function copyReferralCode() {
+      const codeEl = document.getElementById('activeRefCode');
+      const btnLabel = document.getElementById('copyBtnLabel');
+      const text = codeEl ? codeEl.textContent.trim() : PORTAL_CONFIG.defaultRefCode;
+
+      copyTextToClipboard(text, function () {
+        if (btnLabel) {
+          btnLabel.textContent = 'কপি হয়েছে!';
+          setTimeout(function () { btnLabel.textContent = 'কপি কোড'; }, 2000);
+        }
+      });
+    }
+
+    function copyDownloadLink() {
+      const btnLabel = document.getElementById('copyLinkLabel');
+      const dlUrl = new URL(PORTAL_CONFIG.apkHref, window.location.href).href;
+      copyTextToClipboard(dlUrl, function () {
+        if (btnLabel) {
+          btnLabel.textContent = 'লিংক কপি হয়েছে!';
+          setTimeout(function () { btnLabel.textContent = 'লিংক কপি করুন'; }, 2000);
+        }
+      });
+    }
+
+    // =========================================================================
+    // দিন দিন + নির্ধারিত সময় পর পর + ক্লিক ভিত্তিক ডাউনলোড কাউন্টার
+    // =========================================================================
+    const STORAGE_KEY = 'myProfitDlClickCount';
+    let liveTickBonus = 0;
+
+    function getDaysSinceLaunch() {
+      const startParts = (PORTAL_CONFIG.launchDate || '2026-12-01').split('-');
+      if (startParts.length !== 3) return 0;
+      const startUtc = Date.UTC(
+        parseInt(startParts[0], 10),
+        parseInt(startParts[1], 10) - 1,
+        parseInt(startParts[2], 10)
+      );
+      const now = new Date();
+      const todayUtc = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
+      const diffDays = Math.floor((todayUtc - startUtc) / 86400000);
+      return diffDays > 0 ? diffDays : 0;
+    }
+
+    function getClickCount() {
+      try {
+        const val = parseInt(localStorage.getItem(STORAGE_KEY) || '0', 10);
+        return Number.isFinite(val) && val >= 0 ? val : 0;
+      } catch (_) {
+        return 0;
+      }
+    }
+
+    function getTotalDownloadCount() {
+      const dailyBonus = getDaysSinceLaunch() * (PORTAL_CONFIG.dailyIncreasePerDay || 0);
+      return PORTAL_CONFIG.baseDownloadCount + dailyBonus + getClickCount() + liveTickBonus;
+    }
+
+    function renderDownloadCount() {
+      const el = document.getElementById('liveDownloadCount');
+      if (el) {
+        el.textContent = getTotalDownloadCount().toLocaleString('bn-BD') + '+';
+      }
+    }
+
+    renderDownloadCount();
+
+    const secInterval = Math.max(1, Number(PORTAL_CONFIG.intervalSeconds) || 10);
+    setInterval(function () {
+      liveTickBonus += (PORTAL_CONFIG.intervalIncrease || 1);
+      renderDownloadCount();
+    }, secInterval * 1000);
+
+    function handleDownloadClick() {
+      const progWrap = document.getElementById('dlProgressWrap');
+      const barFill = document.getElementById('dlBarFill');
+      const pctText = document.getElementById('dlPercentText');
+      const statusText = document.getElementById('dlStatusText');
+      const box = document.getElementById('dlFeedbackBox');
+
+      if (progWrap && barFill && pctText && statusText) {
+        progWrap.style.display = 'block';
+        let pct = 15;
+        barFill.style.width = pct + '%';
+        pctText.textContent = pct + '%';
+        statusText.textContent = 'প্যাকেজ যাচাই করা হচ্ছে...';
+
+        const steps = [
+          { p: 48, t: 'ডিরেক্ট লিংক সক্রিয় হচ্ছে...' },
+          { p: 82, t: 'ব্রাউজার ডাউনলোড শুরু হচ্ছে...' },
+          { p: 100, t: 'ডাউনলোড শুরু হয়েছে!' }
+        ];
+
+        steps.forEach(function (st, idx) {
+          setTimeout(function () {
+            barFill.style.width = st.p + '%';
+            pctText.textContent = st.p + '%';
+            statusText.textContent = st.t;
+            if (idx === steps.length - 1 && box) {
+              box.style.display = 'block';
+            }
+          }, (idx + 1) * 240);
+        });
+      } else if (box) {
+        box.style.display = 'block';
+      }
+
+      const nextClicks = getClickCount() + 1;
+      try {
+        localStorage.setItem(STORAGE_KEY, String(nextClicks));
+      } catch (_) {}
+      renderDownloadCount();
+    }
+  </script>
 </body>
 </html>
