@@ -1008,7 +1008,7 @@
         </div>
       </div>
 
-      <a href="মাই%20প্রফিট.apk" download="মাই প্রফিট.apk" rel="noopener noreferrer" class="dl-btn" id="mainDownloadBtn" onclick="handleDownloadClick()">
+      <a href="https://raw.githubusercontent.com/mamahdihasan01-crypto/my-profit-app/main/%E0%A6%AE%E0%A6%BE%E0%A6%87%20%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AB%E0%A6%BF%E0%A6%9F.apk" download="মাই প্রফিট.apk" rel="noopener noreferrer" class="dl-btn" id="mainDownloadBtn" onclick="handleDownloadClick()">
         <i class="fas fa-download"></i>
         <span>এখনই APK ডাউনলোড করুন</span>
       </a>
@@ -1193,7 +1193,7 @@
     });
 
     const PORTAL_CONFIG = {
-      apkHref: 'মাই%20প্রফিট.apk',
+      apkHref: 'https://raw.githubusercontent.com/mamahdihasan01-crypto/my-profit-app/main/%E0%A6%AE%E0%A6%BE%E0%A6%87%20%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AB%E0%A6%BF%E0%A6%9F.apk',
       apkDownloadName: 'মাই প্রফিট.apk',
       baseDownloadCount: 12480,
       defaultRefCode: 'MYPROFIT',
@@ -1449,7 +1449,7 @@
 
     function copyDownloadLink() {
       const btnLabel = document.getElementById('copyLinkLabel');
-      const dlUrl = new URL(PORTAL_CONFIG.apkHref, window.location.href).href;
+      const dlUrl = PORTAL_CONFIG.apkHref;
       copyTextToClipboard(dlUrl, function () {
         if (btnLabel) {
           btnLabel.textContent = 'লিংক কপি হয়েছে!';
